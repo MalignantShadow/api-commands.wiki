@@ -1,3 +1,5 @@
+[Examples](//www.github.com/MalignantShadow/api-commands/tree/master/examples)
+
 Commands are objects that have a name, some aliases, a description, arguments, a handler, and optionally sub-commands.
 
 # Creating
@@ -98,4 +100,4 @@ There already a few types defined for you. These include (but are not limited to
 * `ArgumentTypes.INT` - If `Integer.parseInt(input)` does not throw an exception, the value is returned, otherwise, `null` is returned
 * `ArgumentTypes.DOUBLE` - If `Double.parseDouble(input)` does not throw an exception, the value is returned, otherwise, `null` is returned
 * `ArgumentTypes.NUMBER` - `ArgumentTypes.INT` will be tried first; if that doesn't work, `ArgumentTypes.DOUBLE` will be tried. If neither works, `null` is returned.
-* `ArgumentTypes.enumValue()` - Look through an array enum values (e.g. `.values()`) and see if the input matches the enum value's name (case-insensitive) or it's aliases (if it implements [Aliasable](//www.github.com/MalignantShadow/api-util/blob/master/src/info/malignantshadow/api/util/aliases/Aliasable.java))
+* `ArgumentTypes.enumValue()` - Look through an array enum values (e.g. `.values()`) and see if the input matches the enum value's name (case-insensitive by default) or it's aliases (if it implements [Aliasable](//www.github.com/MalignantShadow/api-util/blob/master/src/info/malignantshadow/api/util/aliases/Aliasable.java))

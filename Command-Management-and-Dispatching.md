@@ -4,7 +4,7 @@ Command Managers are the objects that store commands. Using a `CommandManager` r
 `CommandSender` is a simple class that represents who sent a command. If you'd like, you can even extend the class to override the `print(String)` and `printErr(String)` methods to print messages to the sender in a custom way (for example, [BukkitCommandSender](//www.github.com/MalignantShadow/api-bukkit/blob/master/src/info/malignantshadow/api/bukkit/commands/BukkitCommandSender.java)) By default, the methods simply print to `System.out` and `System.err`, respectively. 
 
 # Creating Commands
-To create a simple command you can use `new Command(name, description, aliases)`, but there is a lot more to it than that. Commands also need arguments (usually). To learn how to fully take advantage of a commands features, head over to the [[Creating a Command]] page.
+To create a simple command you can use `new Command(name, description, aliases)`, but there is a lot more to it than that. Commands also need arguments (usually). To learn how to fully take advantage of a commands features, head over to the [[Creating Commands]] page.
 
 # Adding Commands
 Commands are added using the `push` method. The method returns the same `CommandManager` that it was called from, so you can repeatedly add commands, like so:
